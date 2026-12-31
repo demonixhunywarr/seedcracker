@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "azarloo-seed-cracker",
+  "version": "${version}",
+  "name": "Azarloo Seed Cracker",
+  "description": "Works out a world seed from the structures you find. Press K in game.",
+  "authors": ["Azarloo"],
+  "license": "MIT",
+  "icon": "assets/azarloo-seed-cracker/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.azarloo.seedcracker.AzarlooSeedCracker"] },
+  "mixins": ["azarloo-seed-cracker.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
